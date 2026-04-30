@@ -166,7 +166,7 @@ fun KawireGauge(offset: Float, modifier: Modifier = Modifier) {
     val animatedOffset by animateFloatAsState(targetValue= offset, label="needle")
     Box(contentAlignment=  Alignment.Center, modifier = modifier.size(300.dp)){
         Canvas(modifier = Modifier.fillMaxSize()) {
-            val center = Offset(size.width / 2, size.height / 2)
+            val center = Offset(size.width / 2, size.height)
             val radius = size.width / 2
 
             drawArc(

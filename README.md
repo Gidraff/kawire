@@ -12,5 +12,5 @@ An android application to help you with tuning your guitar. The aim of the proje
 - [ ] Implement 'cents' calculations and visual feedback (Green for in-tune)
 - [ ] Add low-pass filter to reduce ambient noise interference.
 
-![img.png](./img.png)
+![img_1.png](img_1.png)
 
