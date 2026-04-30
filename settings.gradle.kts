@@ -17,6 +17,10 @@ plugins {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        maven {
+            name = "jitpack"
+            url = uri("https://jitpack.io")
+        }
         google()
         mavenCentral()
     }
